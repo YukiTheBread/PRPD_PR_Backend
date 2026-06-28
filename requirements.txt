@@ -1,0 +1,13 @@
+Flask
+numpy
+opencv-python
+Pillow
+matplotlib
+
+keras
+tensorflow
+
+python-dotenv
+
+gunicorn
+waitress
